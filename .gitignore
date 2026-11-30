@@ -1,0 +1,43 @@
+# TwinCAT 3 / Visual Studio - Penn-State-REC-CTRL-27
+
+# IDE caches and user-specific settings
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.ide
+
+# TwinCAT generated build and runtime files
+_Boot/
+_CompileInfo/
+*.compileinfo
+*.tmc
+*.tmcRefac
+*.tpy
+
+# Cached standard Beckhoff libraries (retain other vendor/custom libraries)
+_Libraries/beckhoff automation gmbh/
+
+# Local trial licenses
+TrialLicense.tclrs
+
+# Backups and temporary files
+*.bak
+*.tmp
+*.log
+*.swp
+~$*
+
+# Visual Studio build output
+[Bb]in/
+[Oo]bj/
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Keep source projects, PLC objects and reference archives tracked.
+# .sln, .tsproj, .plcproj, .TcPOU, .TcGVL, .TcDUT, .TcTTO,
+# .xti, .tnzip and other intentional project/reference files.
